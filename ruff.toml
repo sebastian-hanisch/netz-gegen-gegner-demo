@@ -1,0 +1,6 @@
+target-version = "py312"
+extend-exclude = ["tools/_zwischen"]
+
+[lint]
+select = ["E", "F", "I"]
+ignore = ["E501"]

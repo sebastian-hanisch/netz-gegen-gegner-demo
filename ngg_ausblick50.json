@@ -1,0 +1,25 @@
+{
+  "schema": "ngg-ausblick50-1",
+  "quelle": "Vormessung der Nachmessungen L1 und L3 (eigene Umsetzungen mit numpy-Zufallsstrom, 200 gleichverteilte Instanzen mit 50 Orten); nicht neu gemessen, händisch übernommen",
+  "n": 50,
+  "instanzen": 200,
+  "konstruktion_K": 1225,
+  "zeilen": [
+    {"name": "Zeigernetz, Greedy (4 000 Schritte, 5 Gewichts-Seeds)", "art": "netz", "K": 1225, "O": 760000, "gap": 19.72, "ref": null},
+    {"name": "Zeigernetz, Greedy aus allen 50 Startorten", "art": "netz", "K": 61250, "O": 7590000, "gap": 11.18, "ref": null},
+    {"name": "Zeigernetz, Sampling k = 8", "art": "netz", "K": 9800, "O": 1740000, "gap": 21.49, "ref": null},
+    {"name": "Zeigernetz, Sampling k = 32", "art": "netz", "K": 39200, "O": 5080000, "gap": 17.77, "ref": null},
+    {"name": "Nächster Nachbar", "art": "klassisch", "K": 1225, "O": 9800, "gap": 22.28, "ref": "0 von 200"},
+    {"name": "Nächster Nachbar, bester aus 50 Starts", "art": "klassisch", "K": 61250, "O": 490000, "gap": 11.30, "ref": "0 von 200"},
+    {"name": "Farthest Insertion", "art": "klassisch", "K": 1225, "O": 9800, "gap": 5.61, "ref": null},
+    {"name": "Nächster Nachbar + 2-opt", "art": "klassisch", "K": 5414, "O": 43312, "gap": 5.58, "ref": "1 von 200"},
+    {"name": "Nächster Nachbar + 2-opt + Or-opt", "art": "klassisch", "K": 37204, "O": 290332, "gap": 2.19, "ref": "32 von 200"},
+    {"name": "2-opt + Or-opt mit Neustarts, 2 048 K", "art": "klassisch", "K": 2048, "O": 16384, "gap": 20.74, "ref": "0 von 200"},
+    {"name": "2-opt + Or-opt mit Neustarts, 8 192 K", "art": "klassisch", "K": 8192, "O": 65536, "gap": 7.32, "ref": "2 von 200"},
+    {"name": "2-opt + Or-opt mit Neustarts, 32 768 K", "art": "klassisch", "K": 32768, "O": 262144, "gap": 3.31, "ref": "16 von 200"},
+    {"name": "2-opt + Or-opt mit Neustarts, 131 072 K", "art": "klassisch", "K": 131072, "O": 1048576, "gap": 1.08, "ref": "56 von 200"}
+  ],
+  "exakt": {"bewiesen": 182, "gesamt": 200, "median_s": 5.3, "gls_a_gleich_b": 69, "referenz_ueber_optimum": 24, "referenz_ueber_optimum_mittel": 0.51},
+  "training": {"schritte": 4000, "batch": 120, "touren": 480000, "minuten": 5.7, "unter_nn_seeds": 5, "seeds": 5, "lange_schritte": 12000, "lange_gap": 17.7},
+  "hinweis": "Tabelle der Nachmessung L1 und L3; nicht live; Training nicht in der App; Gegner bei 50 Orten nicht abgestimmt. K der Verfahren der Vormessung ist die Zahl ihrer Tourlängen-Auswertungen (Umrechnung: eine Starttour oder ein Delta zählt 1, eine Konstruktion 1 225); O der klassischen Verfahren 8 je Kandidat (Annahme)."
+}
