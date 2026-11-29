@@ -10,7 +10,11 @@ Lauffähig mit: streamlit run app.py
 import numpy as np
 import streamlit as st
 
+# ruff: noqa: E402  (die Hilfsimporte stehen absichtlich hinter dem ersten Aufruf von modul_frisch)
 import modul_frisch
+
+modul_frisch.aktualisieren(__file__)      # vor den Hilfsimporten: nach einem Update neu laden, bevor einzelne Namen importiert werden
+
 import ngg_constants as C
 import ngg_construct as CO
 import ngg_costs as K
@@ -33,7 +37,7 @@ from ngg_count import (
 from ngg_layout import dunkles_design, kopf_css
 
 st.set_page_config(page_title="Das Netz gegen eingestellte Gegner – Sebastian Hanisch", layout="wide")
-modul_frisch.aktualisieren(__file__)
+modul_frisch.aktualisieren(__file__)      # zweiter Aufruf: Stand der eben erst geladenen Hilfsmodule merken
 
 
 # ---------------------------------------------------------------------------------------------------------------------------------------------

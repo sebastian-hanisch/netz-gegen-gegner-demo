@@ -113,7 +113,7 @@ verhält sich wie das Merkmalsnetz (0 von 24 Zellen in K).
 
 ## Tests
 
-**306 Tests** in 21 Testdateien (grün, rund zwei Minuten mit einem Prozess und einem BLAS-Thread; zwei davon als `slow` markiert):
+**311 Tests** in 21 Testdateien (grün, rund zwei Minuten mit einem Prozess und einem BLAS-Thread; zwei davon als `slow` markiert):
 
 * **Kern:** `test_count.py`, `test_moves.py` (Zugmenge M(n), Delta gegen volle Neuberechnung jedes Zugs, Vergleich mit der Zugmenge aus Stück 4), `test_construct.py`, `test_search.py` (Abstieg gegen zweite Umsetzung in reinem Python, Budget vollständig gebucht, Lokalminimum auf zwei Wegen, Nachbarliste, Annealing-Annahmerate), `test_tune.py`, `test_stats.py`, `test_costs.py` (Break-even auf drei Wegen).
 * **Orakel:** `test_oracle_netz_gegen_gegner.py` (Held-Karp gegen Aufzählung und CP-SAT, Längen aus den Koordinaten neu gerechnet, Rangtests gegen scipy, Netz-Tabellen gegen die erzeugten Instanzen).
